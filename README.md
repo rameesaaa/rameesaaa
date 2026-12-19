@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there 👋 I'm Rameesa Parveen
 
-<!--
-**rameesaaa/rameesaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Computer Science Student in Cybersecurity & Ethical Hacking
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer | Cybersecurity Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Interested in Software Development and Application Development
+- 🔐 Exploring Cybersecurity and Ethical Hacking
+- 🤖 Learning Python and Machine Learning
+- 💡 Passionate about building useful applications and learning new technologies
+
+### Technical Skills
+- Python
+- Flask
+- HTML & CSS
+- Machine Learning
+- MySQL
+- Cybersecurity Fundamentals
+
+### Projects
+- [Fake News Detection](https://github.com/rameesaaa/Fake-News-Detection) – Machine Learning web application to detect fake and real news.
+
+### Career Interests
+Software Development | Web Development | Application Development | Cybersecurity 
+Ethical Hacking
+
+✨ Always learning, building, and growing!
